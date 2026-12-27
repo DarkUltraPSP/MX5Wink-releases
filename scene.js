@@ -221,6 +221,7 @@
   const middle = (z) => sunX + bend * Math.max(0, z - 1.2) * Math.max(0, 1 - 1.2 / z);
 
   function draw() {
+    if (!sky) return; // no size yet, see fit()
     ctx.drawImage(sky, 0, 0);
     for (let y = HORIZON + 1; y < H; y++) {
       const z = REACH / (y - HORIZON), half = ROAD / z, m = middle(z), stripe = z - travelled;

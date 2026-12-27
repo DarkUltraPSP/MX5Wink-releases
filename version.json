@@ -1,10 +1,10 @@
 {
- "version": "1.1",
- "code": 104,
- "apk": "mx5wink-1.1.apk",
- "sha256": "892d7973b6c2dc43bce3cdfdb51f79e767cb06c0fd796a7f12cd834854b6c59c",
+ "version": "1.2",
+ "code": 111,
+ "apk": "mx5wink-1.2.apk",
+ "sha256": "2283b26edf651e3e70749e20b7462094721bb6de00b7125e3321be23946a3509",
  "date": "2026-12-27",
  "changes": [
-  "Nouvelle icône"
+  "Correction : l'application ne s'ouvrait pas"
  ]
 }

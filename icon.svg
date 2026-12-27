@@ -1,0 +1,24 @@
+<!-- The app's icon (res/drawable/ic_launcher_*), cropped as a launcher shows it -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><clipPath id="c"><rect x="18" y="18" width="72" height="72" rx="17"/></clipPath><radialGradient id="g1" gradientUnits="userSpaceOnUse" cx="190" cy="248" r="285"><stop offset="0" stop-color="#FFF6DC" stop-opacity="0.816"/><stop offset="1" stop-color="#FFF6DC" stop-opacity="0"/></radialGradient><radialGradient id="g2" gradientUnits="userSpaceOnUse" cx="192" cy="274" r="90"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#FFF6DC"/><stop offset="1" stop-color="#E3D6AE"/></radialGradient></defs><g clip-path="url(#c)">
+<path d="M0,0h108v108h-108z" fill="#14160F"/>
+<path d="M24,50a30,30 0,1 1,60 0a30,30 0,1 1,-60 0z" fill="#4A3513"/>
+<path d="M0,72h108v36h-108z" fill="#0C0D09"/>
+<g transform="translate(23 35.5) scale(0.062)"><path d="M66,440h70a40,40 0,0 1,40 40v210a40,40 0,0 1,-40 40h-70a40,40 0,0 1,-40 -40v-210a40,40 0,0 1,40 -40z" fill="#2A2C26"/>
+<path d="M864,440h70a40,40 0,0 1,40 40v210a40,40 0,0 1,-40 40h-70a40,40 0,0 1,-40 -40v-210a40,40 0,0 1,40 -40z" fill="#2A2C26"/>
+<path d="M118,226C142,160 172,88 204,50C232,14 360,0 500,0C640,0 768,14 796,50C828,88 858,160 882,226Q500,252 118,226z" fill="#B96F05"/>
+<path d="M160,214C182,158 208,102 236,72C256,52 370,44 500,44C630,44 744,52 764,72C792,102 818,158 840,214Q500,238 160,214z" fill="#2B2E25"/>
+<path d="M280,60L380,52L250,224L176,218z" fill="#FFFFFF" fill-opacity="0.149"/>
+<path d="M20,172a46,46 0,1 1,92 0a46,46 0,1 1,-92 0z" fill="#B96F05"/>
+<path d="M888,172a46,46 0,1 1,92 0a46,46 0,1 1,-92 0z" fill="#B96F05"/>
+<path d="M124,218C92,236 70,268 52,306C26,352 14,392 14,430C14,500 40,574 84,616C104,636 130,646 160,652Q500,688 840,652C870,646 896,636 916,616C960,574 986,500 986,430C986,392 974,352 948,306C930,268 908,236 876,218Q500,246 124,218z" fill="#FFB23E"/>
+<path d="M14,430C14,500 40,574 84,616C104,636 130,646 160,652Q500,688 840,652C870,646 896,636 916,616C960,574 986,500 986,430Q940,520 500,524T14,430z" fill="#E39322"/>
+<path d="M118,384Q500,408 882,384" fill="none" stroke="#E39322" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290,566Q500,548 710,566C746,570 752,592 730,612C694,644 604,652 500,652C396,652 306,644 270,612C248,592 254,570 290,566z" fill="#1A1205"/>
+<path d="M124,432h134a28,28 0,0 1,28 28v0a28,28 0,0 1,-28 28h-134a28,28 0,0 1,-28 -28v0a28,28 0,0 1,28 -28z" fill="#F6F3E8"/>
+<path d="M742,432h134a28,28 0,0 1,28 28v0a28,28 0,0 1,-28 28h-134a28,28 0,0 1,-28 -28v0a28,28 0,0 1,28 -28z" fill="#F6F3E8"/>
+<path d="M-95,248a285,285 0,1 1,570 0a285,285 0,1 1,-570 0z" fill="url(#g1)"/>
+<path d="M74,158h238l-16,227l-208,-7z" fill="#1A1205"/>
+<path d="M74,124h238a20,20 0,0 1,20 20v5a20,20 0,0 1,-20 20h-238a20,20 0,0 1,-20 -20v-5a20,20 0,0 1,20 -20z" fill="#FFB23E"/>
+<path d="M102,274a90,90 0,1 1,180 0a90,90 0,1 1,-180 0z" fill="url(#g2)"/>
+<path d="M700,376L688,300L880,292L900,368" fill="none" stroke="#1A1205" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g></svg>

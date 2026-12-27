@@ -37,20 +37,9 @@
   h1 { font-size: 34px; line-height: 1.1; margin: 6px 0 10px; letter-spacing: -.01em; }
   .lead { color: var(--dim); max-width: 46ch; }
 
-  /* The app's own drawing (ui/CarFront): 9 frames, a headlight going up. It winks now and then. */
-  .car {
-    /* wider than the text: room for the headlight's halo */
-    aspect-ratio: 1240 / 740; margin: 14px -16px 18px;
-    background: url(car.webp) 0 0 / 100% 900% no-repeat;
-  }
-  @media (prefers-reduced-motion: no-preference) {
-    .car { animation: wink 5s infinite; }
-    @keyframes wink {
-      0%, 40% { background-position-y: 0; animation-timing-function: steps(8); }
-      54%, 62% { background-position-y: 100%; animation-timing-function: steps(8); }
-      76%, 100% { background-position-y: 0; }
-    }
-  }
+  /* the pixel scene, see scene.js */
+  .scene { margin: 22px 0 24px; border-radius: 14px; overflow: hidden; aspect-ratio: 240 / 135; background: #16241a; }
+  .scene canvas { display: block; image-rendering: pixelated; cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
 
   .download {
     display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;
@@ -83,7 +72,7 @@
   <h1>MX5 Wink</h1>
   <p class="lead">Clins d'œil, animations et sleepy eye, depuis le téléphone ou un widget.</p>
 
-  <div class="car" role="img" aria-label="Une MX-5 bleue vue de face, qui fait un clin d'œil"></div>
+  <div class="scene"><canvas id="scene" role="img" aria-label="Une MX-5 bleue en pixels roule dans la forêt au coucher du soleil et fait des clins d'œil"></canvas></div>
 
   <a class="download" href="mx5wink-1.2.apk" download>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
@@ -117,5 +106,6 @@
     · <a href="version.json">version.json</a>
   </footer>
 </main>
+<script src="scene.js"></script>
 </body>
 </html>

@@ -1,10 +1,10 @@
 {
- "version": "1.2",
- "code": 111,
- "apk": "mx5wink-1.2.apk",
- "sha256": "2283b26edf651e3e70749e20b7462094721bb6de00b7125e3321be23946a3509",
- "date": "2026-12-27",
+ "version": "1.3",
+ "code": 114,
+ "apk": "mx5wink-1.3.apk",
+ "sha256": "131d0dacc93dd99575248a7fbad20406b29e68695f11bd0371cb56d774caea8f",
+ "date": "2026-12-29",
  "changes": [
-  "Correction : l'application ne s'ouvrait pas"
+  "Nouveau : « Un seul phare » laisse le phare gauche ou droit levé, l'autre baissé"
  ]
 }
